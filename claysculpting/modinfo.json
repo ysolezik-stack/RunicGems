@@ -1,0 +1,9 @@
+{
+  "type": "code",
+  "modid": "claysculpting",
+  "name": "ClaySculpting",
+  "version": "0.1.0",
+  "description": "Mod created with CSModBuilder",
+  "authors": [ "Usol" ],
+  "dependencies": { "game": "1.22.0" }
+}

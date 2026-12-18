@@ -1,0 +1,14 @@
+﻿{
+  "code": "sculptingtool", "class": "ItemSculptingTool", "maxstacksize": 1,
+  "creativeinventory": { "general": ["*"], "claysculpting": ["*"] },
+  "shape": { "base": "claysculpting:item/sculptingtool" },
+  "textures": {
+    "handle": { "base": "game:block/wood/debarked/oak" },
+    "tip": { "base": "game:block/wood/debarked/birch" }
+  },
+  "heldTpHitAnimation": "shears",
+  "heldTpUseAnimation": "shears",
+  "guiTransform": { "translation": {"x":0,"y":0,"z":0}, "rotation": {"x":14,"y":137,"z":-45}, "origin": {"x":0.42,"y":0.05,"z":0.5}, "scale": 2.1 },
+  "tpHandTransform": { "translation": {"x":-0.84,"y":-0.11,"z":-0.48}, "rotation": {"x":0,"y":0,"z":-15}, "scale": 1.0 }
+}
+

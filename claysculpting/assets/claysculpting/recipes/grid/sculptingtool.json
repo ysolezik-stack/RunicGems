@@ -1,0 +1,10 @@
+﻿{
+  "ingredientPattern": "K,S",
+  "ingredients": {
+    "K": { "type": "item", "code": "game:knife-*", "isTool": true, "toolDurabilityCost": 2 },
+    "S": { "type": "item", "code": "game:stick" }
+  },
+  "width": 1, "height": 2,
+  "shapeless": true,
+  "output": { "type": "item", "code": "claysculpting:sculptingtool", "quantity": 1 }
+}

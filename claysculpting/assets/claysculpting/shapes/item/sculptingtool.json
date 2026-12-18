@@ -1,0 +1,38 @@
+﻿{
+  "editor": { "allAngles": false, "entityTextureMode": false },
+  "textureWidth": 16, "textureHeight": 16,
+  "textures": {
+    "handle": "game:block/wood/debarked/oak",
+    "tip": "game:block/wood/debarked/birch"
+  },
+  "elements": [
+    {
+      "name": "handle",
+      "from": [ 1.5, 0.4, 7.6 ],
+      "to": [ 9.5, 1.15, 8.35 ],
+      "faces": {
+        "north": { "texture": "#handle", "uv": [ 0.0, 2.0, 8.0, 3.0 ] },
+        "east":  { "texture": "#handle", "uv": [ 3.0, 0.0, 4.0, 1.0 ] },
+        "south": { "texture": "#handle", "uv": [ 0.0, 4.5, 8.0, 5.5 ] },
+        "west":  { "texture": "#handle", "uv": [ 3.0, 0.0, 4.0, 1.0 ] },
+        "up":    { "texture": "#handle", "uv": [ 0.0, 2.0, 8.0, 3.0 ] },
+        "down":  { "texture": "#handle", "uv": [ 0.0, 3.0, 8.0, 4.0 ] }
+      }
+    },
+    {
+      "name": "blade",
+      "from": [ 9.2, 0.65, 7.45 ],
+      "to": [ 11.8, 0.9, 8.5 ],
+      "rotationOrigin": [ 9.4, 0.78, 7.98 ],
+      "rotationZ": 22.5,
+      "faces": {
+        "north": { "texture": "#tip", "uv": [ 0.0, 2.0, 2.6, 2.5 ] },
+        "east":  { "texture": "#tip", "uv": [ 3.0, 0.0, 4.0, 0.5 ] },
+        "south": { "texture": "#tip", "uv": [ 0.0, 4.5, 2.6, 5.0 ] },
+        "west":  { "texture": "#tip", "uv": [ 3.0, 0.0, 4.0, 0.5 ] },
+        "up":    { "texture": "#tip", "uv": [ 0.0, 2.0, 2.6, 3.0 ] },
+        "down":  { "texture": "#tip", "uv": [ 0.0, 3.0, 2.6, 4.0 ] }
+      }
+    }
+  ]
+}

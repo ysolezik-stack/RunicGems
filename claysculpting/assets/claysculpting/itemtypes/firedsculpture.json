@@ -1,0 +1,16 @@
+{
+  "code": "firedsculpture",
+  "class": "ItemFiredSculpture",
+  "variantgroups": [{ "code": "claytype", "states": ["blue", "red", "fire"] }],
+  "shape": { "base": "claysculpting:block/clayplate" },
+  "texturesByType": {
+    "*-blue": { "all": { "base": "game:block/clay/hardened/blue" } },
+    "*-red": { "all": { "base": "game:block/clay/hardened/red" } },
+    "*-fire": { "all": { "base": "game:block/clay/hardened/fire" } }
+  },
+  "maxstacksize": 1,
+  "guiTransform": { "translation": { "x": 0, "y": 2, "z": 0 }, "rotation": { "x": 22.6, "y": 45, "z": 0 }, "origin": { "x": 0.5, "y": 0.25, "z": 0.5 }, "scale": 1.45 },
+  "tpHandTransform": { "translation": { "x": -0.65, "y": -0.25, "z": -0.55 }, "rotation": { "x": 0, "y": 15, "z": -10 }, "scale": 0.65 },
+  "fpHandTransform": { "translation": { "x": 0.05, "y": -0.1, "z": 0 }, "rotation": { "x": 0, "y": 110, "z": 0 }, "scale": 1.2 },
+  "groundStorageTransform": { "scale": 1 }
+}

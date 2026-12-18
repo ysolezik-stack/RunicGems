@@ -1,0 +1,14 @@
+﻿{
+  "code": "paintbrush", "class": "ItemPaintBrush", "maxstacksize": 1,
+  "creativeinventory": { "general": ["*"], "claysculpting": ["*"] },
+  "shape": { "base": "claysculpting:item/paintbrush" },
+  "textures": {
+    "handle": { "base": "game:block/wood/debarked/oak" },
+    "ferrule": { "base": "game:block/metal/sheet/copper1" },
+    "bristles": { "base": "game:block/hay/bed/bottom" }, "s_andesite": { "base": "game:block/stone/sand/andesite" }, "s_basalt": { "base": "game:block/stone/sand/basalt" }, "s_bauxite": { "base": "game:block/stone/sand/bauxite" }, "s_chalk": { "base": "game:block/stone/sand/chalk" }, "s_chert": { "base": "game:block/stone/sand/chert" }, "s_claystone": { "base": "game:block/stone/sand/claystone" }, "s_conglomerate": { "base": "game:block/stone/sand/conglomerate" }, "s_granite": { "base": "game:block/stone/sand/granite" }, "s_greenmarble": { "base": "game:block/stone/sand/greenmarble" }, "s_halite": { "base": "game:block/stone/sand/halite" }, "s_kimberlite": { "base": "game:block/stone/sand/kimberlite" }, "s_limestone": { "base": "game:block/stone/sand/limestone" }, "s_obsidian": { "base": "game:block/stone/sand/obsidian" }, "s_peridotite": { "base": "game:block/stone/sand/peridotite" }, "s_phyllite": { "base": "game:block/stone/sand/phyllite" }, "s_redmarble": { "base": "game:block/stone/sand/redmarble" }, "s_sandstone": { "base": "game:block/stone/sand/sandstone" }, "s_scoria": { "base": "game:block/stone/sand/scoria" }, "s_shale": { "base": "game:block/stone/sand/shale" }, "s_slate": { "base": "game:block/stone/sand/slate" }, "s_suevite": { "base": "game:block/stone/sand/suevite" }, "s_tuff": { "base": "game:block/stone/sand/tuff" }, "s_whitemarble": { "base": "game:block/stone/sand/whitemarble" }
+  },
+  "heldTpHitAnimation": "shears",
+  "heldTpUseAnimation": "shears",
+  "guiTransform": { "translation": {"x":0,"y":0,"z":0}, "rotation": {"x":14,"y":137,"z":-45}, "origin": {"x":0.42,"y":0.05,"z":0.5}, "scale": 2.1 },
+  "tpHandTransform": { "translation": {"x":-0.84,"y":-0.11,"z":-0.48}, "rotation": {"x":0,"y":0,"z":-15}, "scale": 1.0 }
+}

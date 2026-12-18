@@ -1,0 +1,17 @@
+{
+  "tabname-claysculpting": "Clay Sculpting",
+  "block-claysculpture-blue": "Blue Clay Sculpture Base",
+  "block-claysculpture-red": "Red Clay Sculpture Base",
+  "block-claysculpture-fire": "Fire Clay Sculpture Base",
+  "item-rawsculpture-blue": "Raw Blue Clay Sculpture",
+  "item-rawsculpture-red": "Raw Red Clay Sculpture",
+  "item-rawsculpture-fire": "Raw Fire Clay Sculpture",
+  "item-firedsculpture-blue": "Blue Clay Sculpture",
+  "item-firedsculpture-red": "Red Clay Sculpture",
+  "item-firedsculpture-fire": "Fire Clay Sculpture",
+  "item-sculptingtool": "Sculpting Tool",
+  "item-paintbrush": "Glaze Paint Brush"
+,
+  "handbook-guide-title": "Clay Sculpting: Complete Guide",
+  "handbook-guide-text": "<strong>1. Tools & Sculpture Base</strong><br>Clayform a <strong>Clay Sculpture Base</strong> and craft a <a href=\"handbook://item-claysculpting:sculptingtool\">Sculpting Tool</a> (knife + stick) and a <a href=\"handbook://item-claysculpting:paintbrush\">Glaze Paint Brush</a> (dry grass + stick).<br><br><strong>2. Sculpting Tool Modes (F Key)</strong><br> <strong>12. Sculpt 1x1 & 2x2:</strong> RMB adds voxels, LMB carves. 1 clay = 25 voxels.<br> <strong>3. New Part:</strong> RMB creates a separate movable sub-part (up to 12 per sculpture).<br> <strong>45. Move (1 & 0.5 voxel):</strong> RMB shifts outward along clicked face, LMB inward.<br> <strong>67. Rotate (15 & 5):</strong> RMB rotates around face axis, LMB reverses.<br> <strong>8. Finish Sculpting:</strong> RMB lifts the Raw Sculpture into your inventory for firing.<br><br><strong>3. Mineral Glaze Painting</strong><br> <strong>RMB</strong> with the brush on any <strong>Sand</strong> block or layer to load pigment (up to 64 charges).<br> <strong>RMB</strong> on a voxel paints 1 sub-pixel (1/4 face), <strong>LMB</strong> paints the full voxel face.<br> <strong>RMB</strong> on <strong>water</strong> (river, barrel, bucket) to wash the brush.<br><br><strong>4. Beehive Kiln Firing & Shades</strong><br>Fire your Raw Sculpture in a Beehive Kiln or Pit Kiln. Shade depends on open vents:<br> <strong>3 Open:</strong> standard fired color.<br> <strong>2 Open:</strong> gray / orange / earthy orange.<br> <strong>1 Open:</strong> cream white / tan.<br> <strong>0 Open (all closed):</strong> black / dark brown.<br><br><strong>5. Placement, Rotation & Authorship</strong><br> <strong>RMB</strong> places with <strong>5</strong> rotation snap; hold <strong>Ctrl + RMB</strong> for <strong>90</strong> cardinal snap.<br> Up to <strong>8 sculptures</strong> can share a single block space.<br> <strong>RMB with a Feather</strong> on a placed fired sculpture to name it and record your author signature."
+}
